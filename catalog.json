@@ -1,0 +1,185 @@
+{
+  "engines": {
+    "unity": {
+      "title": "Unity",
+      "mcp": "https://github.com/german-krasnikov/unity-biome-mcp",
+      "games": [
+        {
+          "title": "Forge Business",
+          "file": "unity-forge-business.html",
+          "preview": "unity-forge-business.webp",
+          "libraries": [
+            "PixiJS",
+            "Planck.js",
+            "glMatrix",
+            "quarks.core",
+            "Yoga",
+            "css-select",
+            "tiny-lru",
+            "GSAP",
+            "Transpose runtime",
+            "fflate"
+          ],
+          "bytes": 4751232,
+          "sha256": "e697586e2a1a002216c1229cf99e39ef1db768846be944f47d80dad1560abd5f"
+        },
+        {
+          "title": "Match3",
+          "file": "unity-match3.html",
+          "preview": "unity-match3.webp",
+          "libraries": [
+            "Three.js",
+            "GSAP",
+            "Transpose runtime",
+            "fflate"
+          ],
+          "bytes": 652383,
+          "sha256": "4d2b1294d95017b02ad09a33dbc19dd0b17073cedad39418df7b199570688fea",
+          "source": "https://github.com/german-krasnikov/match3-ai"
+        },
+        {
+          "title": "Score Jam 36",
+          "file": "unity-score-jam36.html",
+          "preview": "unity-score-jam36.webp",
+          "libraries": [
+            "PixiJS",
+            "Planck.js",
+            "glMatrix",
+            "quarks.core",
+            "Yoga",
+            "css-select",
+            "tiny-lru",
+            "GSAP",
+            "Transpose runtime",
+            "fflate"
+          ],
+          "bytes": 4910620,
+          "sha256": "703a4597ca246d77baeda6b2a51a639062c267d9f6b4ca15677dad9b40cc658a"
+        }
+      ],
+      "url": "https://unity.com/"
+    },
+    "unreal": {
+      "title": "Unreal Engine",
+      "mcp": "https://github.com/german-krasnikov/biome-unreal-mcp",
+      "games": [
+        {
+          "title": "Blueprint Sandbox",
+          "file": "unreal.html",
+          "preview": "unreal.webp",
+          "libraries": [
+            "Three.js",
+            "meshoptimizer"
+          ],
+          "bytes": 1960373,
+          "sha256": "f2d81cb6ca3962ee1b4dcd7bede3300e870a1becc1c12e61dc16aa88e0873543",
+          "source": "https://github.com/motionforge/Unreal-Engine-5-Game-Starter-Template"
+        }
+      ],
+      "url": "https://www.unrealengine.com/"
+    },
+    "godot": {
+      "title": "Godot",
+      "mcp": "https://github.com/german-krasnikov/biome-godot-mcp",
+      "games": [
+        {
+          "title": "Knight Platformer",
+          "file": "godot.html",
+          "preview": "godot.webp",
+          "libraries": [
+            "PixiJS",
+            "Planck.js",
+            "glMatrix"
+          ],
+          "bytes": 1677596,
+          "sha256": "57fab150d84984d846fe0904ea44099a0e40e3cd66df88071cedd7bd34f37fd3",
+          "source": "https://github.com/Hernandez712/KnightPlatformer"
+        }
+      ],
+      "url": "https://godotengine.org/"
+    },
+    "cocos": {
+      "title": "Cocos Creator",
+      "mcp": "https://github.com/german-krasnikov/biome-cocos-mcp",
+      "games": [
+        {
+          "title": "Mini 2048",
+          "file": "cocos-mini-2048.html",
+          "preview": "cocos-mini-2048.webp",
+          "libraries": [
+            "PixiJS",
+            "glMatrix"
+          ],
+          "bytes": 180040,
+          "sha256": "8f629014822fbb9c393ada8f0b8da2908416d48e31fce59d8d4be0d0b256629c",
+          "source": "https://github.com/liangxudongsun/mini-2048/tree/d4ebfce781dfa05e0d87802be653b4a63a59a0c8"
+        },
+        {
+          "title": "Meow Match 3",
+          "file": "cocos-meow.html",
+          "preview": "cocos-meow.webp",
+          "libraries": [
+            "Three.js",
+            "quarks.core"
+          ],
+          "bytes": 1888828,
+          "sha256": "075aff947949f5d125161c84b5e482ef6ea7e5588e5036b71bed07ac3a3d83e9",
+          "source": "https://github.com/iwae/meow/tree/938e66c44b9fd2673a3ead737df3b1796e02c0bd"
+        }
+      ],
+      "url": "https://www.cocos.com/en/creator",
+      "language": "TypeScript"
+    },
+    "libgdx": {
+      "title": "libGDX",
+      "mcp": "https://github.com/german-krasnikov/biome-libgdx-mcp",
+      "games": [
+        {
+          "title": "Pax Britannica",
+          "file": "libgdx-pax-britannica.html",
+          "preview": "libgdx-pax-britannica.webp",
+          "libraries": [
+            "PixiJS",
+            "glMatrix"
+          ],
+          "bytes": 1904796,
+          "sha256": "bffcbb09c95a5ef91fdbef3cc02889257d8c6a6a8d7e5c100ecdc0003d9d1f2d",
+          "source": "https://github.com/libgdx/libgdx-demo-pax-britannica/tree/ed171830fd9918b041cdc0ff4b1e3f009521de33",
+          "compiler": "TeaVM"
+        },
+        {
+          "title": "Invaders",
+          "file": "libgdx-invaders.html",
+          "preview": "libgdx-invaders.webp",
+          "libraries": [
+            "PixiJS",
+            "@pixi/3d",
+            "glMatrix"
+          ],
+          "bytes": 1914625,
+          "sha256": "8d59e78ed31b297612e1f656a20ac9edc52d5a07f598bd76528ae099bea92711",
+          "source": "https://github.com/libgdx/libgdx-demo-invaders/tree/8e5d9dd7be28bbb882a455ae9d716834990b8abd",
+          "compiler": "TeaVM"
+        }
+      ],
+      "url": "https://libgdx.com/",
+      "language": "Java"
+    }
+  },
+  "libraries": {
+    "PixiJS": "https://pixijs.com/",
+    "Planck.js": "https://piqnt.com/planck.js/",
+    "glMatrix": "https://glmatrix.net/",
+    "quarks.core": "https://github.com/Alchemist0823/three.quarks/tree/master/packages/quarks.core",
+    "Yoga": "https://www.yogalayout.dev/",
+    "css-select": "https://github.com/fb55/css-select",
+    "tiny-lru": "https://github.com/avoidwork/tiny-lru",
+    "GSAP": "https://gsap.com/",
+    "Transpose runtime": "https://github.com/curiosity-ai/transpose",
+    "fflate": "https://github.com/101arrowz/fflate",
+    "Three.js": "https://threejs.org/",
+    "meshoptimizer": "https://meshoptimizer.org/",
+    "TeaVM": "https://teavm.org/",
+    "@pixi/3d": "https://github.com/pixijs/3d"
+  }
+}
