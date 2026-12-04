@@ -1,0 +1,14 @@
+# Game and library notices
+
+The gallery license applies to its own code and presentation. Each playable includes separately authored game code, assets and browser libraries. Their original terms apply. The migrated standalone HTML files are byte-for-byte copies of the previous releases, including any embedded notices. The per-game browser stack and upstream links are in [catalog.json](catalog.json).
+
+| Export | Source and notices |
+| --- | --- |
+| Forge Business and Score Jam 36 | Published playable builds. The original source repositories are private. |
+| Match3 | [Public game source](https://github.com/german-krasnikov/match3-ai) |
+| Blueprint Sandbox | [Game source](https://github.com/motionforge/Unreal-Engine-5-Game-Starter-Template) · [License](notices/unreal-game-starter/LICENSE) |
+| Knight Platformer | [Game source](https://github.com/Hernandez712/KnightPlatformer) · [License](notices/godot-knight-platformer/LICENSE) |
+| Mini 2048 | [Game source](https://github.com/liangxudongsun/mini-2048) · [License](notices/cocos-mini-2048/LICENSE) |
+| Meow Match 3 | [Game source](https://github.com/iwae/meow) · [License](notices/cocos-meow/LICENSE) |
+| Pax Britannica | [Game source](https://github.com/libgdx/libgdx-demo-pax-britannica) · [License](notices/libgdx-pax-britannica/license.txt) |
+| Invaders | [Game source](https://github.com/libgdx/libgdx-demo-invaders) · [Code and asset licenses, authors and contributors](notices/libgdx-invaders/) |
