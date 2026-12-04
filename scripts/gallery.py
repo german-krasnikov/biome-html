@@ -60,7 +60,7 @@ def card(game, folder, libraries, prefix, standalone):
 def render(catalog, selected=None, standalone=False):
     engines = catalog["engines"]
     prefix = "../" if selected else ""
-    title = engines[selected]["title"] + " demos" if selected else "Playable exports"
+    title = engines[selected]["title"] + " demos" if selected else "Biome WebGL export"
     nav = " ".join(anchor(prefix + slug + "/", data["title"]) for slug, data in engines.items())
     home = anchor(prefix or "./", "Biome HTML")
     sections = []
