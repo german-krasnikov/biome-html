@@ -55,7 +55,8 @@
     const homeX = group.edge < 0 ? edgeX : width - edgeX;
     group.x = (group.edge ? homeX : width * 0.5)
       + Math.sin(cycle) * sway + Math.sin(cycle * 0.64 + group.phase) * sway * 0.22;
-    group.centerY = height * group.y + Math.sin(cycle * 0.83 + 0.9) * Math.min(148, height * 0.18);
+    const verticalSweep = Math.min(148, height * (Math.min(group.y, 1 - group.y) - 0.04));
+    group.centerY = height * group.y + Math.sin(cycle * 0.83 + 0.9) * verticalSweep;
     group.lean = Math.cos(cycle + 0.6);
   }
 
