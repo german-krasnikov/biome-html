@@ -22,5 +22,6 @@ article { min-width: 0; background: #19262e; border: 1px solid #30414a; border-r
 p { line-height: 1.5; margin: .4rem 0; }
 .size, .libs, .engine, footer { color: #bdccce; }
 .libs, .size { font-size: .94rem; }
+.libs a, .actions a { display: inline-block; }
 .actions { margin: 1rem 0 0; }
 footer { border-top: 1px solid #30414a; }
