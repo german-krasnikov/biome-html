@@ -1,5 +1,7 @@
 """Generate or check the public gallery. Uses Python 3.11+ standard library only."""
 import argparse
+import base64
+import shutil
 import hashlib
 import json
 from html import escape
@@ -28,33 +30,34 @@ def validate(folder, game):
     bundle = (folder / game["file"]).read_bytes()
     if len(bundle) != game["bytes"] or hashlib.sha256(bundle).hexdigest() != game["sha256"]:
         raise ValueError(f"Release size or SHA-256 mismatch: {folder.name}/{game['file']}")
-    preview = (folder / game["preview"]).read_bytes()
+    preview = (ROOT / "scripts/previews" / game["preview"]).read_bytes()
     if preview[:4] != b"RIFF" or preview[8:12] != b"WEBP":
         raise ValueError(f"Expected a WebP preview: {game['preview']}")
 
 
-def card(game, folder, libraries, details):
+def card(game, folder, libraries, prefix, standalone):
     path = escape(folder + game["file"], quote=True)
-    image = escape(folder + game["preview"], quote=True)
+    preview = "scripts/previews/" + game["preview"]
+    image = prefix + preview
+    if standalone:
+        image = "data:image/webp;base64," + base64.b64encode((ROOT / preview).read_bytes()).decode()
     name = escape(game["title"])
     size = game["bytes"]
-    libraries_line = ""
-    if details:
-        refs = ", ".join(anchor(external(libraries[lib]), lib) for lib in game["libraries"])
-        libraries_line = f'<p class="libs">Browser stack · {refs}</p>'
-        if game.get("compiler"):
-            compiler = game["compiler"]
-            compiler_link = anchor(external(libraries[compiler]), compiler)
-            libraries_line += f'<p class="libs">Java compiler · {compiler_link}</p>'
+    readable = f"{size / 1e6:.2f} MB" if size >= 1_000_000 else f"{size / 1000:.1f} kB"
+    stack = list(game["libraries"])
+    if game.get("compiler"):
+        stack.append(game["compiler"])
+    refs = " ".join(anchor(external(libraries[lib]), lib) for lib in stack)
+    libraries_line = f'<p class="libs" aria-label="Technology stack">{refs}</p>'
     source = " · " + anchor(external(game["source"]), "Game source") if game.get("source") else ""
     return f"""<article>
   <a class="preview" href="{path}" aria-label="Play {name}"><img src="{image}" alt="" loading="lazy"></a>
-  <div class="info"><h3>{name}</h3><p class="size">Standalone HTML · {size:,} bytes</p>
+  <div class="info"><h3>{name}</h3><p class="size">HTML · <data value="{size}" title="{size:,} bytes">{readable}</data></p>
   {libraries_line}<p class="actions"><a href="{path}">Play game</a>{source}</p></div>
 </article>"""
 
 
-def render(catalog, selected=None):
+def render(catalog, selected=None, standalone=False):
     engines = catalog["engines"]
     prefix = "../" if selected else ""
     title = engines[selected]["title"] + " demos" if selected else "Playable exports"
@@ -72,20 +75,28 @@ def render(catalog, selected=None):
             heading = f'<p class="engine">Native engine · {context}</p>'
         else:
             heading = f'<h2>{anchor(slug + "/", engine["title"])}</h2>'
-        cards = "\n".join(card(game, "" if selected else slug + "/", catalog["libraries"], bool(selected)) for game in engine["games"])
+        cards = "\n".join(card(game, "" if selected else slug + "/", catalog["libraries"], prefix, standalone) for game in engine["games"])
         sections.append(f'<section>{heading}<div class="grid">{cards}</div></section>')
     content = "\n".join(sections)
+    style = f'<link rel="stylesheet" href="{prefix}gallery.css">'
+    script = f'<script src="{prefix}scripts/fireflies.js"></script>'
+    notices = anchor(REPO + "/blob/main/THIRD-PARTY-NOTICES.md", "Licenses")
+    if standalone:
+        style = "<style>" + (ROOT / "gallery.css").read_text() + "</style>"
+        script = "<script>" + (ROOT / "scripts/fireflies.js").read_text() + "</script>"
+        notices = anchor(prefix + "licenses.html", "Licenses")
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{escape(title)} · Biome HTML</title><link rel="stylesheet" href="{prefix}gallery.css"></head>
-<body><header><nav aria-label="Catalog">{home}<span>{nav}</span></nav></header>
-<main><h1>{escape(title)}</h1>{content}</main><footer>{anchor(REPO, "Gallery repository")}</footer></body></html>
+<title>{escape(title)} · Biome HTML</title>{style}</head>
+<body><canvas id="fireflies" aria-hidden="true"></canvas><header><nav aria-label="Catalog">{home}<span>{nav}</span></nav></header>
+<main><h1>{escape(title)}</h1>{content}</main><footer>{anchor(REPO, "Gallery repository")}{notices}</footer>{script}</body></html>
 """
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Validate bundles and report stale pages without writing")
+    parser.add_argument("--publish-dir", type=Path, help="Assemble an HTML-only Pages release in a new directory")
     args = parser.parse_args()
     catalog = json.loads((ROOT / "catalog.json").read_text())
     pages = {ROOT / "index.html": render(catalog)}
@@ -104,6 +115,19 @@ def main():
                 raise SystemExit(f"Stale page: {path.relative_to(ROOT)}. Run python3 scripts/gallery.py.")
         else:
             path.write_bytes(html.encode())
+    if args.publish_dir:
+        dest = args.publish_dir
+        dest.mkdir(parents=True, exist_ok=False)
+        (dest / "index.html").write_text(render(catalog, standalone=True))
+        for slug, engine in catalog["engines"].items():
+            (dest / slug).mkdir()
+            (dest / slug / "index.html").write_text(render(catalog, slug, standalone=True))
+            for game in engine["games"]:
+                shutil.copyfile(ROOT / slug / game["file"], dest / slug / game["file"])
+        notices = [ROOT / "LICENSE", ROOT / "THIRD-PARTY-NOTICES.md"]
+        notices.extend(sorted(path for path in (ROOT / "notices").rglob("*") if path.is_file()))
+        sections = "".join(f"<h2>{escape(str(path.relative_to(ROOT)))}</h2><pre>{escape(path.read_text())}</pre>" for path in notices)
+        (dest / "licenses.html").write_text('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Licenses · Biome HTML</title><style>body{max-width:76ch;margin:auto;padding:1rem;font:1rem/1.5 system-ui}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><a href="./">Biome HTML</a><h1>Licenses and notices</h1>' + sections + "</html>")
     print(f"Verified {sum(len(e['games']) for e in catalog['engines'].values())} game files and {len(pages)} gallery pages.")
 
 

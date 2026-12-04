@@ -25,6 +25,6 @@ Open [the local gallery](http://127.0.0.1:8000/). The check uses the Python stan
 
 ## Publish an export
 
-Add the tested build and its preview to the engine directory, update the catalog, and regenerate the pages. GitHub Actions checks pull requests and deploys validated changes from `main` to GitHub Pages. Engine MCP repositories host the editor and runtime integrations. This repository hosts the exported games. See the [contribution guide](CONTRIBUTING.md) and [release history](CHANGELOG.md).
+Add the tested build to the engine directory and its WebP preview to `scripts/previews/`, update the catalog, and regenerate the pages. GitHub Actions checks pull requests and deploys validated changes from `main` to GitHub Pages. Engine MCP repositories host the editor and runtime integrations. This repository hosts the exported games. See the [contribution guide](CONTRIBUTING.md) and [release history](CHANGELOG.md).
 
 The [MIT license](LICENSE) covers the gallery tooling and presentation. Game builds, game assets and bundled libraries retain their respective terms. See [third-party notices](THIRD-PARTY-NOTICES.md).
