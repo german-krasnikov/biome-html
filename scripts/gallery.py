@@ -10,6 +10,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/german-krasnikov/biome-html"
+GUIDE_FILES = ("index.html", "publishing.html", "guide.css")
 
 
 def anchor(url, label):
@@ -63,6 +64,7 @@ def render(catalog, selected=None, standalone=False):
     title = engines[selected]["title"] + " demos" if selected else "Biome WebGL export"
     nav = " ".join(anchor(prefix + slug + "/", data["title"]) for slug, data in engines.items())
     home = anchor(prefix or "./", "Biome HTML")
+    guide = anchor(prefix + "docs/", "Guide")
     sections = []
     for slug, engine in engines.items():
         if selected and slug != selected:
@@ -88,7 +90,7 @@ def render(catalog, selected=None, standalone=False):
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)} · Biome HTML</title>{style}</head>
-<body><canvas id="fireflies" aria-hidden="true"></canvas><header><nav aria-label="Catalog">{home}<span>{nav}</span></nav></header>
+<body><canvas id="fireflies" aria-hidden="true"></canvas><header><nav aria-label="Catalog">{home}<span>{nav} {guide}</span></nav></header>
 <main><h1>{escape(title)}</h1>{content}</main><footer>{anchor(REPO, "Gallery repository")}{notices}</footer>{script}</body></html>
 """
 
@@ -115,9 +117,15 @@ def main():
                 raise SystemExit(f"Stale page: {path.relative_to(ROOT)}. Run python3 scripts/gallery.py.")
         else:
             path.write_bytes(html.encode())
+    for filename in GUIDE_FILES:
+        if not (ROOT / "docs" / filename).is_file():
+            raise SystemExit(f"Missing documentation asset: docs/{filename}")
     if args.publish_dir:
         dest = args.publish_dir
         dest.mkdir(parents=True, exist_ok=False)
+        (dest / "docs").mkdir()
+        for filename in GUIDE_FILES:
+            shutil.copyfile(ROOT / "docs" / filename, dest / "docs" / filename)
         (dest / "index.html").write_text(render(catalog, standalone=True))
         for slug, engine in catalog["engines"].items():
             (dest / slug).mkdir()
