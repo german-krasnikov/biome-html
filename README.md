@@ -1,6 +1,6 @@
 # Biome HTML
 
-[Play Mini 2048](https://german-krasnikov.github.io/biome-html/cocos/cocos-mini-2048.html) in your browser, or [browse all games](https://german-krasnikov.github.io/biome-html/). Each playable is a single HTML file. You can try it on GitHub Pages or download the file from its gallery to play locally.
+[Play Mini 2048](https://german-krasnikov.github.io/biome-html/cocos/cocos-mini-2048.html) in your browser, or [browse all games](https://german-krasnikov.github.io/biome-html/). Each playable is a single HTML file. You can try it on GitHub Pages or save the game link as an HTML file to play locally.
 
 The gallery groups games by their original engine and identifies the libraries used by each browser export. A gallery card links to the public game source when available. For tools that control an editor or a running game from an MCP client, use the separate integration repositories below.
 
@@ -11,6 +11,8 @@ The gallery groups games by their original engine and identifies the libraries u
 | [Godot](https://german-krasnikov.github.io/biome-html/godot/) | [Knight Platformer](https://german-krasnikov.github.io/biome-html/godot/godot.html) | [Biome Godot MCP](https://github.com/german-krasnikov/biome-godot-mcp) |
 | [Cocos Creator](https://german-krasnikov.github.io/biome-html/cocos/) | [Mini 2048](https://german-krasnikov.github.io/biome-html/cocos/cocos-mini-2048.html) | [Biome Cocos MCP](https://github.com/german-krasnikov/biome-cocos-mcp) |
 | [libGDX](https://german-krasnikov.github.io/biome-html/libgdx/) | [Invaders](https://german-krasnikov.github.io/biome-html/libgdx/libgdx-invaders.html) | [Biome libGDX MCP](https://github.com/german-krasnikov/biome-libgdx-mcp) |
+
+[Player guide](https://german-krasnikov.github.io/biome-html/docs/) · [Publishing guide](https://german-krasnikov.github.io/biome-html/docs/publishing.html)
 
 ## Run locally
 
