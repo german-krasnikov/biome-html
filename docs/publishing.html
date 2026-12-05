@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publish an export · Biome HTML</title>
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <nav aria-label="Biome HTML"><a href="../">Gallery</a><a href="./">Guide</a><a href="publishing.html" aria-current="page">Publishing</a></nav>
+  <main id="main">
+    <h1>Publish a standalone export</h1>
+    <ol>
+      <li>Playtest the single HTML file in a browser. Check controls, layout and offline loading.</li>
+      <li>Add the game to its engine directory and a WebP gameplay preview to <code>scripts/previews/</code>. For an update, preserve the existing public filename.</li>
+      <li>Update <a href="https://github.com/german-krasnikov/biome-html/blob/main/catalog.json"><code>catalog.json</code></a> with the exact byte count and SHA-256, the real browser libraries and the public source URL if there is one. Preserve applicable notices in <code>notices/</code>.</li>
+      <li>Generate the gallery, run the checks and open the assembled site before submitting a pull request.</li>
+    </ol>
+    <h2 id="preview">Preview the published artifact</h2>
+    <p>Run these commands from a checkout with Python 3.11 or later:</p>
+    <pre><code>python3 scripts/gallery.py
+python3 scripts/gallery.py --check
+preview="$(mktemp -d)/site"
+python3 scripts/gallery.py --check --publish-dir "$preview"
+python3 -m http.server 8000 --bind 127.0.0.1 --directory "$preview"</code></pre>
+    <p>Open <a href="http://127.0.0.1:8000/">the staging gallery</a>. Check the game, download link, preview and licenses. Check the guide at <a href="http://127.0.0.1:8000/docs/">the local docs route</a>. Stop the server with Ctrl+C.</p>
+    <h2 id="artifact">What ships</h2>
+    <p>The artifact contains standalone gallery pages with embedded assets, the unchanged playable HTML files, a consolidated licenses page and this guide under <code>docs/</code>. It does not publish engine project sources, build caches or the generator.</p>
+    <p><a href="https://github.com/german-krasnikov/biome-html/blob/main/CONTRIBUTING.md">Contribution checklist</a> · <a href="https://github.com/german-krasnikov/biome-html/blob/main/.github/workflows/pages.yml">Pages workflow</a></p>
+  </main>
+</body>
+</html>

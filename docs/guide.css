@@ -1,0 +1,16 @@
+:root {
+  color-scheme: dark;
+  background: #101520;
+  color: #e6edf7;
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+body { max-width: 46rem; margin: auto; padding: 1.5rem; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; border-bottom: 1px solid #49546a; padding-bottom: .75rem; }
+a { color: #9bd8fc; }
+a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+a[aria-current] { color: #fff; font-weight: 700; }
+h1, h2 { line-height: 1.2; margin-top: 1.5em; }
+li + li { margin-top: .5em; }
+.action { display: inline-block; padding: .5em 1em; background: #9bd8fc; color: #101520; font-weight: 700; border-radius: .35rem; }
+pre { background: #212a39; padding: 1rem; overflow-x: auto; border-radius: .35rem; }
+.skip:not(:focus) { position: absolute; clip-path: inset(50%); }
