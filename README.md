@@ -14,6 +14,29 @@ The gallery groups games by their original engine and identifies the libraries u
 
 [Player guide](https://german-krasnikov.github.io/biome-html/docs/) · [Publishing guide](https://german-krasnikov.github.io/biome-html/docs/publishing.html)
 
+<details>
+<summary>Watch five terminal tasks</summary>
+
+![Animated terminal session with five verified tasks](examples/terminal/terminal.svg)
+
+</details>
+
+<details>
+<summary>See the same tasks in a Claude Desktop conversation</summary>
+
+Illustrated conversations about pasted terminal output. The app itself runs in the browser.
+
+![Illustrated conversation using the captured results](examples/terminal/chat.svg)
+
+</details>
+
+<details>
+<summary>Copy the commands and read the complete output</summary>
+
+[Open the five text walkthroughs and their prerequisites](examples/terminal/README.md).
+
+</details>
+
 ## Run locally
 
 Open a game HTML directly or serve the gallery from the repository root.
