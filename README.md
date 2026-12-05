@@ -1,16 +1,16 @@
 # Biome HTML
 
-[Browse the playable exports](https://german-krasnikov.github.io/biome-html/)
+[Play Mini 2048](https://german-krasnikov.github.io/biome-html/cocos/cocos-mini-2048.html) in your browser, or [browse all games](https://german-krasnikov.github.io/biome-html/). Each playable is a single HTML file. You can try it on GitHub Pages or download the file from its gallery to play locally.
 
-Standalone browser games exported from Unity, Unreal Engine, Godot, Cocos Creator and libGDX. Each game is a single HTML file. The engine galleries list its original engine, browser libraries, exact download size and public game source where available.
+The gallery groups games by their original engine and identifies the libraries used by each browser export. A gallery card links to the public game source when available. For tools that control an editor or a running game from an MCP client, use the separate integration repositories below.
 
-| Engine | Gallery | Files |
-| --- | --- | --- |
-| Unity | [Play Unity games](https://german-krasnikov.github.io/biome-html/unity/) | [unity/](unity/) |
-| Unreal Engine | [Play Blueprint Sandbox](https://german-krasnikov.github.io/biome-html/unreal/) | [unreal/](unreal/) |
-| Godot | [Play Knight Platformer](https://german-krasnikov.github.io/biome-html/godot/) | [godot/](godot/) |
-| Cocos Creator | [Play Cocos games](https://german-krasnikov.github.io/biome-html/cocos/) | [cocos/](cocos/) |
-| libGDX | [Play libGDX games](https://german-krasnikov.github.io/biome-html/libgdx/) | [libgdx/](libgdx/) |
+| Gallery | Try a game | Editor or runtime integration |
+|---|---|---|
+| [Unity](https://german-krasnikov.github.io/biome-html/unity/) | [Match3](https://german-krasnikov.github.io/biome-html/unity/unity-match3.html) | [Unity Biome MCP](https://github.com/german-krasnikov/unity-biome-mcp) |
+| [Unreal Engine](https://german-krasnikov.github.io/biome-html/unreal/) | [Blueprint Sandbox](https://german-krasnikov.github.io/biome-html/unreal/unreal.html) | [Biome Unreal MCP](https://github.com/german-krasnikov/biome-unreal-mcp) |
+| [Godot](https://german-krasnikov.github.io/biome-html/godot/) | [Knight Platformer](https://german-krasnikov.github.io/biome-html/godot/godot.html) | [Biome Godot MCP](https://github.com/german-krasnikov/biome-godot-mcp) |
+| [Cocos Creator](https://german-krasnikov.github.io/biome-html/cocos/) | [Mini 2048](https://german-krasnikov.github.io/biome-html/cocos/cocos-mini-2048.html) | [Biome Cocos MCP](https://github.com/german-krasnikov/biome-cocos-mcp) |
+| [libGDX](https://german-krasnikov.github.io/biome-html/libgdx/) | [Invaders](https://german-krasnikov.github.io/biome-html/libgdx/libgdx-invaders.html) | [Biome libGDX MCP](https://github.com/german-krasnikov/biome-libgdx-mcp) |
 
 ## Run locally
 
