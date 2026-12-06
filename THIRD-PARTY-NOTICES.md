@@ -12,3 +12,4 @@ The gallery license applies to its own code and presentation. Each playable incl
 | Meow Match 3 | [Game source](https://github.com/iwae/meow) · [License](notices/cocos-meow/LICENSE) |
 | Pax Britannica | [Game source](https://github.com/libgdx/libgdx-demo-pax-britannica) · [License](notices/libgdx-pax-britannica/license.txt) |
 | Invaders | [Game source](https://github.com/libgdx/libgdx-demo-invaders) · [Code and asset licenses, authors and contributors](notices/libgdx-invaders/) |
+| Roots | [Game source](https://github.com/Mudows/GGJ2023-roots-game) · [License](notices/construct3-roots/LICENSE) · [Font license (OpenDyslexic 3, SIL OFL 1.1)](notices/construct3-roots/OFL.txt) · [Music (Spring Spring, CC0, OpenGameArt)](notices/construct3-roots/MUSIC.md) |

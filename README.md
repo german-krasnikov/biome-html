@@ -11,6 +11,7 @@ The gallery groups games by their original engine and identifies the libraries u
 | [Godot](https://german-krasnikov.github.io/biome-html/godot/) | [Knight Platformer](https://german-krasnikov.github.io/biome-html/godot/godot.html) | [Biome Godot MCP](https://github.com/german-krasnikov/biome-godot-mcp) |
 | [Cocos Creator](https://german-krasnikov.github.io/biome-html/cocos/) | [Mini 2048](https://german-krasnikov.github.io/biome-html/cocos/cocos-mini-2048.html) | [Biome Cocos MCP](https://github.com/german-krasnikov/biome-cocos-mcp) |
 | [libGDX](https://german-krasnikov.github.io/biome-html/libgdx/) | [Invaders](https://german-krasnikov.github.io/biome-html/libgdx/libgdx-invaders.html) | [Biome libGDX MCP](https://github.com/german-krasnikov/biome-libgdx-mcp) |
+| [Construct 3](https://german-krasnikov.github.io/biome-html/construct3/) | [Roots](https://german-krasnikov.github.io/biome-html/construct3/construct3-roots.html) | [Biome Construct 3 MCP](https://github.com/german-krasnikov/biome-construct3-mcp) |
 
 [Player guide](https://german-krasnikov.github.io/biome-html/docs/) · [Publishing guide](https://german-krasnikov.github.io/biome-html/docs/publishing.html)
 
