@@ -1,5 +1,25 @@
 {
   "engines": {
+    "construct3": {
+      "title": "Construct 3",
+      "mcp": "https://github.com/german-krasnikov/biome-construct3-mcp",
+      "games": [
+        {
+          "title": "Roots",
+          "file": "construct3-roots.html",
+          "preview": "construct3-roots.webp",
+          "libraries": [
+            "PixiJS",
+            "glMatrix"
+          ],
+          "bytes": 1561339,
+          "sha256": "c1a1c8bc063ceaa6ecae64428b3e591706316307d50505c2055b6b446aa92120",
+          "source": "https://github.com/Mudows/GGJ2023-roots-game/tree/b6b204ab25de4f626c61b8ac053de8999a8a7291"
+        }
+      ],
+      "url": "https://www.construct.net/",
+      "language": "Event sheets"
+    },
     "unity": {
       "title": "Unity",
       "mcp": "https://github.com/german-krasnikov/unity-biome-mcp",
