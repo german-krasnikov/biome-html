@@ -1,48 +1,5 @@
 {
   "engines": {
-    "roblox": {
-      "title": "Roblox",
-      "mcp": "https://github.com/german-krasnikov/biome-roblox-mcp",
-      "games": [
-        {
-          "title": "Obby",
-          "file": "roblox-obby.html",
-          "preview": "roblox-obby.webp",
-          "libraries": [
-            "PixiJS",
-            "@pixi/3d",
-            "glMatrix",
-            "cannon-es",
-            "luau-web"
-          ],
-          "bytes": 4184481,
-          "sha256": "ec6a6c036ec46f8a8e9bd157cf5013ce47e810e3f7f9be42b5e69dc728d41ef5",
-          "source": "https://github.com/Ramzan584/roblox-obby-starter-pack/tree/d17c80269209be5837f097e75433bb1a5006637c"
-        }
-      ],
-      "url": "https://create.roblox.com/",
-      "language": "Luau"
-    },
-    "construct3": {
-      "title": "Construct 3",
-      "mcp": "https://github.com/german-krasnikov/biome-construct3-mcp",
-      "games": [
-        {
-          "title": "Roots",
-          "file": "construct3-roots.html",
-          "preview": "construct3-roots.webp",
-          "libraries": [
-            "PixiJS",
-            "glMatrix"
-          ],
-          "bytes": 1561339,
-          "sha256": "c1a1c8bc063ceaa6ecae64428b3e591706316307d50505c2055b6b446aa92120",
-          "source": "https://github.com/Mudows/GGJ2023-roots-game/tree/b6b204ab25de4f626c61b8ac053de8999a8a7291"
-        }
-      ],
-      "url": "https://www.construct.net/",
-      "language": "Event sheets"
-    },
     "unity": {
       "title": "Unity",
       "mcp": "https://github.com/german-krasnikov/unity-biome-mcp",
@@ -207,6 +164,49 @@
       ],
       "url": "https://libgdx.com/",
       "language": "Java"
+    },
+    "construct3": {
+      "title": "Construct 3",
+      "mcp": "https://github.com/german-krasnikov/biome-construct3-mcp",
+      "games": [
+        {
+          "title": "Roots",
+          "file": "construct3-roots.html",
+          "preview": "construct3-roots.webp",
+          "libraries": [
+            "PixiJS",
+            "glMatrix"
+          ],
+          "bytes": 1561339,
+          "sha256": "c1a1c8bc063ceaa6ecae64428b3e591706316307d50505c2055b6b446aa92120",
+          "source": "https://github.com/Mudows/GGJ2023-roots-game/tree/b6b204ab25de4f626c61b8ac053de8999a8a7291"
+        }
+      ],
+      "url": "https://www.construct.net/",
+      "language": "Event sheets"
+    },
+    "roblox": {
+      "title": "Roblox",
+      "mcp": "https://github.com/german-krasnikov/biome-roblox-mcp",
+      "games": [
+        {
+          "title": "Obby",
+          "file": "roblox-obby.html",
+          "preview": "roblox-obby.webp",
+          "libraries": [
+            "PixiJS",
+            "@pixi/3d",
+            "glMatrix",
+            "cannon-es",
+            "luau-web"
+          ],
+          "bytes": 4184481,
+          "sha256": "ec6a6c036ec46f8a8e9bd157cf5013ce47e810e3f7f9be42b5e69dc728d41ef5",
+          "source": "https://github.com/Ramzan584/roblox-obby-starter-pack/tree/d17c80269209be5837f097e75433bb1a5006637c"
+        }
+      ],
+      "url": "https://create.roblox.com/",
+      "language": "Luau"
     }
   },
   "libraries": {
