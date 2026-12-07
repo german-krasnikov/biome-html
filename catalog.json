@@ -177,9 +177,22 @@
             "PixiJS",
             "glMatrix"
           ],
-          "bytes": 1561339,
-          "sha256": "c1a1c8bc063ceaa6ecae64428b3e591706316307d50505c2055b6b446aa92120",
+          "bytes": 1566462,
+          "sha256": "eb6175ccb4a74e993c85d5cf3027fffc8dcf0775dc865a6070f7058741da69f6",
           "source": "https://github.com/Mudows/GGJ2023-roots-game/tree/b6b204ab25de4f626c61b8ac053de8999a8a7291"
+        },
+        {
+          "title": "Survivors",
+          "file": "construct3-survivors.html",
+          "preview": "construct3-survivors.webp",
+          "libraries": [
+            "PixiJS",
+            "Planck.js",
+            "glMatrix"
+          ],
+          "bytes": 318762,
+          "sha256": "4f3d143e4a31067dae4160b0b4f3f92f73c05aa728e8f4e7ec7a75c81adf7d8b",
+          "source": "https://github.com/fodi/construct-3-projects/tree/4cd387425b1a6c20bf7607190be7b237a4a52f4a/projectfolders/SurvivorslikeTemplate"
         }
       ],
       "url": "https://www.construct.net/",
