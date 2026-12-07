@@ -177,8 +177,8 @@
             "PixiJS",
             "glMatrix"
           ],
-          "bytes": 1566509,
-          "sha256": "97914d5b40ab756866acb6e63d254cce1bbe5af14186263788ea3c7e58a0458b",
+          "bytes": 1566471,
+          "sha256": "0c7c717404da3bcd16e71ba6a40a24db9a054f22d89e0d8d8fd1ce3871726373",
           "source": "https://github.com/Mudows/GGJ2023-roots-game/tree/b6b204ab25de4f626c61b8ac053de8999a8a7291"
         },
         {
@@ -190,8 +190,8 @@
             "Planck.js",
             "glMatrix"
           ],
-          "bytes": 318598,
-          "sha256": "65de532844b8500ac6af8fb52fd4575a00443038ff58a127c3233fa102e324c2",
+          "bytes": 318693,
+          "sha256": "9acf524219730929fa347b1be4b0ad5a89625f621e6a92d26249900ecfff2e58",
           "source": "https://github.com/fodi/construct-3-projects/tree/4cd387425b1a6c20bf7607190be7b237a4a52f4a/projectfolders/SurvivorslikeTemplate"
         }
       ],
