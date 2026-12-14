@@ -133,7 +133,10 @@ def main():
             for game in engine["games"]:
                 shutil.copyfile(ROOT / slug / game["file"], dest / slug / game["file"])
         notices = [ROOT / "LICENSE", ROOT / "THIRD-PARTY-NOTICES.md"]
-        notices.extend(sorted(path for path in (ROOT / "notices").rglob("*") if path.is_file()))
+        notices.extend(sorted(
+            path for path in (ROOT / "notices").rglob("*")
+            if path.name != ".DS_Store" and path.is_file()
+        ))
         sections = "".join(f"<h2>{escape(str(path.relative_to(ROOT)))}</h2><pre>{escape(path.read_text())}</pre>" for path in notices)
         (dest / "licenses.html").write_text('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Licenses · Biome HTML</title><style>body{max-width:76ch;margin:auto;padding:1rem;font:1rem/1.5 system-ui}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><a href="./">Biome HTML</a><h1>Licenses and notices</h1>' + sections + "</html>")
     print(f"Verified {sum(len(e['games']) for e in catalog['engines'].values())} game files and {len(pages)} gallery pages.")

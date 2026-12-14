@@ -59,6 +59,30 @@
       ],
       "url": "https://unity.com/"
     },
+    "unity-spark": {
+      "title": "Unity Spark",
+      "mcp": "https://github.com/german-krasnikov/biome-unity-spark-mcp",
+      "games": [
+        {
+          "title": "Kampung Life",
+          "file": "unity-spark-kampung-life.html",
+          "preview": "unity-spark-kampung-life.webp",
+          "libraries": [
+            "PixiJS",
+            "@pixi/3d",
+            "Three.js",
+            "cannon-es",
+            "glMatrix",
+            "fflate",
+            "tiny-lru"
+          ],
+          "bytes": 45780679,
+          "sha256": "e351b904ea63dcb8f2b3c59d78113ec2c76315f0da5b043c2da179a9a04d33e1"
+        }
+      ],
+      "url": "https://spark.unity.com/",
+      "language": "Lua"
+    },
     "unreal": {
       "title": "Unreal Engine",
       "mcp": "https://github.com/german-krasnikov/biome-unreal-mcp",
@@ -210,12 +234,25 @@
             "PixiJS",
             "@pixi/3d",
             "glMatrix",
-            "cannon-es",
             "luau-web"
           ],
-          "bytes": 4184481,
-          "sha256": "ec6a6c036ec46f8a8e9bd157cf5013ce47e810e3f7f9be42b5e69dc728d41ef5",
+          "bytes": 3872069,
+          "sha256": "b7b50285732f16c737830279d814355cf9037212f32ad99564e208a2bee58114",
           "source": "https://github.com/Ramzan584/roblox-obby-starter-pack/tree/d17c80269209be5837f097e75433bb1a5006637c"
+        },
+        {
+          "title": "Gym Tycoon",
+          "file": "roblox-gym-tycoon.html",
+          "preview": "roblox-gym-tycoon.webp",
+          "libraries": [
+            "PixiJS",
+            "@pixi/3d",
+            "glMatrix",
+            "luau-web"
+          ],
+          "bytes": 4519550,
+          "sha256": "72d929be93f9bece189b641c89043433796b5e4cb75e34e863d8fa464b67661c",
+          "source": "https://github.com/jason-lee88/roblox-gym-tycoon"
         }
       ],
       "url": "https://create.roblox.com/",
@@ -237,7 +274,7 @@
     "meshoptimizer": "https://meshoptimizer.org/",
     "TeaVM": "https://teavm.org/",
     "@pixi/3d": "https://github.com/pixijs/3d",
-    "cannon-es": "https://www.npmjs.com/package/cannon-es",
-    "luau-web": "https://www.npmjs.com/package/luau-web"
+    "cannon-es": "https://github.com/pmndrs/cannon-es",
+    "luau-web": "https://github.com/xNasuni/luau-web"
   }
 }
