@@ -18,7 +18,7 @@ def anchor(url, label):
 
 
 def external(url):
-    if urlsplit(url).scheme != "https" or not urlsplit(url).hostname:
+    if not isinstance(url, str) or urlsplit(url).scheme != "https" or not urlsplit(url).hostname:
         raise ValueError(f"Expected an HTTPS project link: {url}")
     return url
 
@@ -36,6 +36,32 @@ def validate(folder, game):
         raise ValueError(f"Expected a WebP preview: {game['preview']}")
 
 
+def byte_data(size, *, mb_only=False):
+    if type(size) is not int or size <= 0:
+        raise ValueError(f"Expected positive integer bytes: {size!r}")
+    readable = f"{size / 1e6:.2f} MB" if mb_only or size >= 1_000_000 else f"{size / 1000:.1f} kB"
+    return f'<data value="{size}" title="{size:,} bytes">{readable}</data>'
+
+
+def size_comparison(game, prefix):
+    sizes = game["size_comparison"]
+    original = game["original"]
+    rows = (
+        ("HTML", sizes["html_download_bytes"], game["bytes"]),
+        (original["platform"], sizes["original_download_bytes"], sizes["original_decoded_bytes"]),
+    )
+    guide = anchor(prefix + "docs/#download-sizes", "Download sizes")
+    body = "\n".join(
+        f'<tr><th scope="row">{escape(label)}</th><td>{byte_data(download, mb_only=True)}</td><td>{byte_data(decoded, mb_only=True)}</td></tr>'
+        for label, download, decoded in rows
+    )
+    return f"""<table class="size-comparison">
+  <caption>{guide}</caption>
+  <thead><tr><th scope="col">Build</th><th scope="col">Download</th><th scope="col">Decoded</th></tr></thead>
+  <tbody>{body}</tbody>
+  </table>"""
+
+
 def card(game, folder, libraries, prefix, standalone):
     path = escape(folder + game["file"], quote=True)
     preview = "scripts/previews/" + game["preview"]
@@ -43,18 +69,23 @@ def card(game, folder, libraries, prefix, standalone):
     if standalone:
         image = "data:image/webp;base64," + base64.b64encode((ROOT / preview).read_bytes()).decode()
     name = escape(game["title"])
-    size = game["bytes"]
-    readable = f"{size / 1e6:.2f} MB" if size >= 1_000_000 else f"{size / 1000:.1f} kB"
+    size = f'<p class="size">HTML · {byte_data(game["bytes"])}</p>'
+    if "size_comparison" in game:
+        size = size_comparison(game, prefix)
     stack = list(game["libraries"])
     if game.get("compiler"):
         stack.append(game["compiler"])
     refs = " ".join(anchor(external(libraries[lib]), lib) for lib in stack)
     libraries_line = f'<p class="libs" aria-label="Technology stack">{refs}</p>'
     source = " · " + anchor(external(game["source"]), "Game source") if game.get("source") else ""
+    original = ""
+    if "original" in game:
+        original_game = game["original"]
+        original = " · " + anchor(external(original_game["url"]), f"Play original ({original_game['title']})")
     return f"""<article>
   <a class="preview" href="{path}" aria-label="Play {name}"><img src="{image}" alt="" loading="lazy"></a>
-  <div class="info"><h3>{name}</h3><p class="size">HTML · <data value="{size}" title="{size:,} bytes">{readable}</data></p>
-  {libraries_line}<p class="actions"><a href="{path}">Play game</a>{source}</p></div>
+  <div class="info"><h3>{name}</h3>{size}
+  {libraries_line}<p class="actions"><a href="{path}">Play game</a>{original}{source}</p></div>
 </article>"""
 
 

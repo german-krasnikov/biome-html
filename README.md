@@ -7,7 +7,7 @@ The gallery groups games by their original engine and identifies the libraries u
 | Gallery | Try a game | Editor or runtime integration |
 |---|---|---|
 | [Unity](https://german-krasnikov.github.io/biome-html/unity/) | [Match3](https://german-krasnikov.github.io/biome-html/unity/unity-match3.html) | [Unity Biome MCP](https://github.com/german-krasnikov/unity-biome-mcp) |
-| [Unity Spark](https://german-krasnikov.github.io/biome-html/unity-spark/) | [Kampung Life](https://german-krasnikov.github.io/biome-html/unity-spark/unity-spark-kampung-life.html) | [Biome Unity Spark MCP](https://github.com/german-krasnikov/biome-unity-spark-mcp) |
+| [Unity Spark](https://german-krasnikov.github.io/biome-html/unity-spark/) | [Kampung Life](https://german-krasnikov.github.io/biome-html/unity-spark/unity-spark-kampung-life.html) · [GTA7 on Unity Play](https://play.unity.com/en/games/5c950d1a-4c72-4a25-9a55-4049d97e0c12/gta7) | [Biome Unity Spark MCP](https://github.com/german-krasnikov/biome-unity-spark-mcp) |
 | [Unreal Engine](https://german-krasnikov.github.io/biome-html/unreal/) | [Blueprint Sandbox](https://german-krasnikov.github.io/biome-html/unreal/unreal.html) | [Biome Unreal MCP](https://github.com/german-krasnikov/biome-unreal-mcp) |
 | [Godot](https://german-krasnikov.github.io/biome-html/godot/) | [Knight Platformer](https://german-krasnikov.github.io/biome-html/godot/godot.html) | [Biome Godot MCP](https://github.com/german-krasnikov/biome-godot-mcp) |
 | [Cocos Creator](https://german-krasnikov.github.io/biome-html/cocos/) | [Mini 2048](https://german-krasnikov.github.io/biome-html/cocos/cocos-mini-2048.html) | [Biome Cocos MCP](https://github.com/german-krasnikov/biome-cocos-mcp) |
