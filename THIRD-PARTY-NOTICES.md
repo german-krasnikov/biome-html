@@ -6,6 +6,7 @@ The gallery license applies to its own code and presentation. Each playable incl
 | --- | --- |
 | Forge Business and Score Jam 36 | Published playable builds. The original source repositories are private. |
 | Match3 | [Public game source](https://github.com/german-krasnikov/match3-ai) |
+| Kampung Life | Private game source · [Bundled library notices](notices/unity-spark-kampung-life/LIBRARIES.txt) |
 | Blueprint Sandbox | [Game source](https://github.com/motionforge/Unreal-Engine-5-Game-Starter-Template) · [License](notices/unreal-game-starter/LICENSE) |
 | Knight Platformer | [Game source](https://github.com/Hernandez712/KnightPlatformer) · [License](notices/godot-knight-platformer/LICENSE) |
 | Mini 2048 | [Game source](https://github.com/liangxudongsun/mini-2048) · [License](notices/cocos-mini-2048/LICENSE) |
@@ -13,5 +14,6 @@ The gallery license applies to its own code and presentation. Each playable incl
 | Pax Britannica | [Game source](https://github.com/libgdx/libgdx-demo-pax-britannica) · [License](notices/libgdx-pax-britannica/license.txt) |
 | Invaders | [Game source](https://github.com/libgdx/libgdx-demo-invaders) · [Code and asset licenses, authors and contributors](notices/libgdx-invaders/) |
 | Roots | [Game source](https://github.com/Mudows/GGJ2023-roots-game) · [License](notices/construct3-roots/LICENSE) · [Font license (OpenDyslexic 3, SIL OFL 1.1)](notices/construct3-roots/OFL.txt) · [Music (Spring Spring, CC0, OpenGameArt)](notices/construct3-roots/MUSIC.md) |
-| Obby | [Game source](https://github.com/Ramzan584/roblox-obby-starter-pack/tree/d17c80269209be5837f097e75433bb1a5006637c) · [License](notices/roblox-obby/LICENSE) · [luau-web 1.5.1 (MIT)](https://www.npmjs.com/package/luau-web) |
+| Obby | [Game source](https://github.com/Ramzan584/roblox-obby-starter-pack/tree/d17c80269209be5837f097e75433bb1a5006637c) · [License](notices/roblox-obby/LICENSE) · [luau-web 1.5.1 (MIT)](notices/luau-web/LICENSE) |
+| Gym Tycoon | [Game source](https://github.com/jason-lee88/roblox-gym-tycoon) · [License](notices/roblox-gym-tycoon/LICENSE) · [luau-web 1.5.1 (MIT)](notices/luau-web/LICENSE) |
 | Survivors | [Game source](https://github.com/fodi/construct-3-projects/tree/4cd387425b1a6c20bf7607190be7b237a4a52f4a/projectfolders/SurvivorslikeTemplate) · [License](notices/construct3-survivors/LICENSE) |
