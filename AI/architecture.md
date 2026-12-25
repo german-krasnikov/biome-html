@@ -102,6 +102,6 @@ After replacing Kampung Life, measure `html_download_bytes` again from the deplo
 curl -sI -H 'Accept-Encoding: gzip' https://german-krasnikov.github.io/biome-html/unity-spark/unity-spark-kampung-life.html | grep -i '^content-length'
 ```
 
-**Add an engine.** Create its folder with at least one game. Add the engine to `catalog.json` with `title`, `mcp`, `url`, `games` and optional `language`, add new library names to `libraries`, run the script and update the hand-kept copies. An engine with empty `games` and no folder makes generation fail after it has rewritten pages.
+**Add an engine.** Create its folder with at least one game. Add the engine to `catalog.json` with `title`, `url`, `games` and optional `mcp` and `language`, add new library names to `libraries`, run the script and update the hand-kept copies. An engine with empty `games` and no folder makes generation fail after it has rewritten pages.
 
 **Change the gallery pages.** Edit `render()` or `card()`, run the script and commit the pages with the code. Style lives in `gallery.css`. The background in `scripts/fireflies.js` stops for reduced motion and hidden tabs.

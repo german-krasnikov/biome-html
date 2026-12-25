@@ -56,7 +56,7 @@ shasum -a 256 unity-match3.html
 ```
 
 ```text
-4d2b1294d95017b02ad09a33dbc19dd0b17073cedad39418df7b199570688fea  unity-match3.html
+8e8c9295fda503e312147d40265ba70ffb605f7574847168d9236461f2a70bf5  unity-match3.html
 ```
 
 The same value means you have the published file. If it differs, the download broke or the game was updated. [`catalog.json`](catalog.json) lists the current size and SHA-256 of every game. On Linux, use `sha256sum`.
@@ -121,7 +121,7 @@ Done playing? These tools work on projects in the engines themselves.
 | [biome-libgdx-mcp](https://github.com/german-krasnikov/biome-libgdx-mcp) | Inspect and edit a running libGDX desktop game |
 | [biome-roblox-mcp](https://github.com/german-krasnikov/biome-roblox-mcp) | Read and set properties in Roblox Studio through its official MCP (no live test yet) |
 
-There is one for [Unity Spark](https://github.com/german-krasnikov/biome-unity-spark-mcp) and one for [Construct 3](https://github.com/german-krasnikov/biome-construct3-mcp) too.
+There is one for [Construct 3](https://github.com/german-krasnikov/biome-construct3-mcp) too.
 
 ## License
 

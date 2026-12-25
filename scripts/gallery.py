@@ -104,7 +104,8 @@ def render(catalog, selected=None, standalone=False):
             context = anchor(external(engine["url"]), engine["title"])
             if engine.get("language"):
                 context += " · " + escape(engine["language"])
-            context += " · " + anchor(external(engine["mcp"]), "MCP repository")
+            if engine.get("mcp"):
+                context += " · " + anchor(external(engine["mcp"]), "MCP repository")
             heading = f'<p class="engine">Native engine · {context}</p>'
         else:
             heading = f'<h2>{anchor(slug + "/", engine["title"])}</h2>'
