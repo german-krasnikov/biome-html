@@ -59,39 +59,6 @@
       ],
       "url": "https://unity.com/"
     },
-    "unity-spark": {
-      "title": "Unity Spark",
-      "games": [
-        {
-          "title": "Kampung Life",
-          "file": "unity-spark-kampung-life.html",
-          "preview": "unity-spark-kampung-life.webp",
-          "libraries": [
-            "PixiJS",
-            "@pixi/3d",
-            "Three.js",
-            "cannon-es",
-            "glMatrix",
-            "fflate",
-            "tiny-lru"
-          ],
-          "bytes": 45780571,
-          "sha256": "f76459960ae4c3ee0c1b81296a8ed5c5de6b320b7b069907f0d843d0b1b62599",
-          "original": {
-            "title": "GTA7",
-            "platform": "Unity Play",
-            "url": "https://play.unity.com/en/games/5c950d1a-4c72-4a25-9a55-4049d97e0c12/gta7"
-          },
-          "size_comparison": {
-            "html_download_bytes": 33517481,
-            "original_download_bytes": 228564361,
-            "original_decoded_bytes": 354200843
-          }
-        }
-      ],
-      "url": "https://spark.unity.com/",
-      "language": "Lua"
-    },
     "unreal": {
       "title": "Unreal Engine",
       "mcp": "https://github.com/german-krasnikov/biome-unreal-mcp",
@@ -283,7 +250,6 @@
     "meshoptimizer": "https://meshoptimizer.org/",
     "TeaVM": "https://teavm.org/",
     "@pixi/3d": "https://github.com/pixijs/3d",
-    "cannon-es": "https://github.com/pmndrs/cannon-es",
     "luau-web": "https://github.com/xNasuni/luau-web"
   }
 }

@@ -6,7 +6,6 @@ The gallery license applies to its own code and presentation. Each playable incl
 | --- | --- |
 | Forge Business and Score Jam 36 | Published playable builds. The original source repositories are private. |
 | Match3 | [Public game source](https://github.com/german-krasnikov/match3-ai) |
-| Kampung Life | [Original game (GTA7) on Unity Play](https://play.unity.com/en/games/5c950d1a-4c72-4a25-9a55-4049d97e0c12/gta7) · Private game source · [Bundled library notices](notices/unity-spark-kampung-life/LIBRARIES.txt) |
 | Blueprint Sandbox | [Game source](https://github.com/motionforge/Unreal-Engine-5-Game-Starter-Template) · [License](notices/unreal-game-starter/LICENSE) |
 | Knight Platformer | [Game source](https://github.com/Hernandez712/KnightPlatformer) · [License](notices/godot-knight-platformer/LICENSE) |
 | Mini 2048 | [Game source](https://github.com/liangxudongsun/mini-2048) · [License](notices/cocos-mini-2048/LICENSE) |

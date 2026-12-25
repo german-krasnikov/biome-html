@@ -1,18 +1,18 @@
 # Biome HTML
 
-**Play games from eight engines in your browser. Keep each as one HTML file.**
+**Play games from seven engines in your browser. Keep each as one HTML file.**
 
-Single-file HTML games made with Unity, Unity Spark, Unreal Engine, Godot, Cocos Creator, libGDX, Construct 3 and Roblox. Play them on GitHub Pages, or download one and open it offline. Free, nothing to install.
+Single-file HTML games made with Unity, Unreal Engine, Godot, Cocos Creator, libGDX, Construct 3 and Roblox. Play them on GitHub Pages, or download one and open it offline. Free, nothing to install.
 
 **[▶ Play Match3](https://german-krasnikov.github.io/biome-html/unity/unity-match3.html)** (652 kB, mouse or touch; hold a phone sideways) · [Pick another game](#pick-a-game) · [Keep a game](#keep-a-game)
 
-[![One large paper file with a folded corner has the game Match3 from Unity running on its page. It is named unity-match3.html, 652.4 kB. Beside it, drawn smaller, lie files with games from Unreal Engine, Godot, Cocos Creator, libGDX, Construct 3, Roblox and Unity Spark. A crossed-out Wi-Fi sign shows that they open offline. In the film, a Match3 move finishes after the Wi-Fi goes out.](docs/assets/film.svg)](https://german-krasnikov.github.io/biome-html/unity/unity-match3.html)
+[![One large paper file with a folded corner has the game Match3 from Unity running on its page. It is named unity-match3.html, 652.4 kB. Beside it, drawn smaller, lie files with games from Unreal Engine, Godot, Cocos Creator, libGDX, Construct 3 and Roblox. A crossed-out Wi-Fi sign shows that they open offline. In the film, a Match3 move finishes after the Wi-Fi goes out.](docs/assets/film.svg)](https://german-krasnikov.github.io/biome-html/unity/unity-match3.html)
 
 Illustration, redrawn from moves played in the published files. [See what we tested](#what-we-tested).
 
 ## Pick a Game
 
-Click a name and the game opens. The first five play with a mouse or a finger. The other nine are best with a keyboard.
+Click a name and the game opens. The first five play with a mouse or a finger. The other eight are best with a keyboard.
 
 | Game | What you do | Controls |
 |---|---|---|
@@ -26,7 +26,6 @@ Click a name and the game opens. The first five play with a mouse or a finger. T
 | **[Mini 2048](https://german-krasnikov.github.io/biome-html/cocos/cocos-mini-2048.html)**<br>[Cocos Creator](https://german-krasnikov.github.io/biome-html/cocos/), 180.0&nbsp;kB | Slide and merge number tiles | Arrow keys |
 | **[Roots](https://german-krasnikov.github.io/biome-html/construct3/construct3-roots.html)**<br>[Construct 3](https://german-krasnikov.github.io/biome-html/construct3/), 1.57&nbsp;MB | Grow a root to water, dodge the poison | Click PLAY, then arrow keys |
 | **[Obby](https://german-krasnikov.github.io/biome-html/roblox/roblox-obby.html)**<br>[Roblox](https://german-krasnikov.github.io/biome-html/roblox/), 3.87&nbsp;MB | Run an obstacle course against the clock | WASD, Space |
-| **[Kampung Life](https://german-krasnikov.github.io/biome-html/unity-spark/unity-spark-kampung-life.html)**<br>[Unity Spark](https://german-krasnikov.github.io/biome-html/unity-spark/), 45.78&nbsp;MB | Plant and harvest on Grandma's farm | WASD, drag to look, Space, E |
 | **[Gym Tycoon](https://german-krasnikov.github.io/biome-html/roblox/roblox-gym-tycoon.html)**<br>[Roblox](https://german-krasnikov.github.io/biome-html/roblox/), 4.52&nbsp;MB | Stroll around a blocky gym (some scripts fail) | WASD |
 | **[Survivors](https://german-krasnikov.github.io/biome-html/construct3/construct3-survivors.html)**<br>[Construct 3](https://german-krasnikov.github.io/biome-html/construct3/), 318.9&nbsp;kB | Walk a quiet field (bare template) | Arrow keys |
 | **[Blueprint Sandbox](https://german-krasnikov.github.io/biome-html/unreal/unreal.html)**<br>[Unreal Engine](https://german-krasnikov.github.io/biome-html/unreal/), 1.96&nbsp;MB | Visit small Blueprint demos (preview) | WASD, drag to look, Space, E |
@@ -65,7 +64,7 @@ The same value means you have the published file. If it differs, the download br
 
 ### What We Tested
 
-On December 25, 2026 we opened all 14 files from disk in desktop Chromium with the network off. Each one reached its start screen or first scene and made no network request.
+On December 25, 2026 we opened all 13 files from disk in desktop Chromium with the network off. Each one reached its start screen or first scene and made no network request.
 
 In Match3 we cut the network in the middle of a move, and the move finished. We also played moves offline in Meow Match 3, Mini 2048, Knight Platformer and Invaders. We did not play every game to the end. The phone tips come from emulated screens, not real phones.
 
@@ -83,9 +82,8 @@ These are not the engines' own web exports. They run on web libraries such as Pi
 
 - **Rough edges.** Gym Tycoon logs script errors while it loads, so parts of it may not work. Survivors showed no enemies when we tried it. Blueprint Sandbox carries a PREVIEW badge. Mini 2048 shows its key hint in Chinese.
 - **No online scores.** The leaderboard in Score Jam 36 cannot connect in this version. The game starts without it.
-- **One big file.** Kampung Life is 45.78 MB, a 33.5 MB download. Select **Collect** if it appears, then **Next** to read Grandma's letters. The [player guide](https://german-krasnikov.github.io/biome-html/docs/) has more. The other 13 files are under 5 MB.
 - **Safety.** A game is JavaScript that runs in your browser tab. You install nothing, and you can delete a saved file at any time.
-- **Reuse.** Each game keeps its own terms, so check the [notices](THIRD-PARTY-NOTICES.md) before you share or change one. Forge Business, Score Jam 36 and Kampung Life have private source.
+- **Reuse.** Each game keeps its own terms, so check the [notices](THIRD-PARTY-NOTICES.md) before you share or change one. Forge Business and Score Jam 36 have private source.
 - **Your own project.** If your engine has its own web export, use that. [Godot's](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_web.html), for example, writes several files that you serve from a web server.
 
 ## Add a Game

@@ -27,7 +27,7 @@ How it works inside: [architecture.md](architecture.md).
 |---|---|
 | Titles, file names, sizes, hashes, sources, libraries | `catalog.json` |
 | Release steps | [`CONTRIBUTING.md`](../CONTRIBUTING.md) |
-| Controls and what you do in each game | The [game table](../README.md#pick-a-game); the catalog has none. Kampung Life also in `docs/index.html` |
+| Controls and what you do in each game | The [game table](../README.md#pick-a-game); the catalog has none. |
 | How download sizes are measured | `docs/index.html`, "Download sizes" |
 | Licenses | `THIRD-PARTY-NOTICES.md` |
 | Security reports | [`SECURITY.md`](../SECURITY.md) |
@@ -53,7 +53,7 @@ python3 scripts/gallery.py --check --publish-dir "$preview"
 python3 -m http.server 8000 --bind 127.0.0.1 --directory "$preview"
 ```
 
-`--check` ends with `Verified 14 game files and 9 gallery pages.`
+`--check` ends with `Verified 13 game files and 8 gallery pages.`
 `--publish-dir` without `--check` rewrites the gallery pages in your checkout first.
 
 ## Gates
