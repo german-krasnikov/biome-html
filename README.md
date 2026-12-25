@@ -113,11 +113,11 @@ Done playing? These tools work on projects in the engines themselves.
 | Repository | What it does |
 |---|---|
 | [unity-biome-mcp](https://github.com/german-krasnikov/unity-biome-mcp) | Edit and playtest an open Unity project from an AI client, a terminal or a chat in the editor |
-| [biome-godot-mcp](https://github.com/german-krasnikov/biome-godot-mcp) | Inspect and edit an open Godot .NET scene from a terminal |
+| [biome-godot-mcp](https://github.com/german-krasnikov/biome-godot-mcp) | Read and edit an open Godot .NET scene from an AI client or a terminal |
 | [biome-unreal-mcp](https://github.com/german-krasnikov/biome-unreal-mcp) | Experimental Unreal Engine 5 editor bridge |
 | [biome-cocos-mcp](https://github.com/german-krasnikov/biome-cocos-mcp) | Edit Cocos Creator scenes and assets from an MCP client or a terminal |
 | [biome-libgdx-mcp](https://github.com/german-krasnikov/biome-libgdx-mcp) | Inspect and edit a running libGDX desktop game |
-| [biome-roblox-mcp](https://github.com/german-krasnikov/biome-roblox-mcp) | Read and set properties in Roblox Studio through its official MCP (no live test yet) |
+| [biome-roblox-mcp](https://github.com/german-krasnikov/biome-roblox-mcp) | Read an open Roblox Studio place and change its parts through Roblox's official MCP |
 
 There is one for [Construct 3](https://github.com/german-krasnikov/biome-construct3-mcp) too.
 
